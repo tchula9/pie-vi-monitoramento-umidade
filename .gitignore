@@ -1,0 +1,7 @@
+firmware/**/secrets.h
+app/android/app/google-services.json
+app/build/
+app/.dart_tool/
+*.iml
+.idea/
+.omc/

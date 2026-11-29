@@ -1,0 +1,34 @@
+name: iOS
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['app/**', '.github/workflows/ios.yml']
+
+jobs:
+  ipa:
+    runs-on: macos-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: 3.47.7
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - run: flutter test
+      - run: flutter build ios --release --no-codesign
+      - run: |
+          mkdir Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          zip -qry Umidade_do_Armazem.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Umidade_do_Armazem-ios
+          path: app/Umidade_do_Armazem.ipa
+          retention-days: 30
