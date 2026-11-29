@@ -256,6 +256,23 @@ A pedido do autor, o histórico do app passou a imitar o painel **Time series** 
 - **Conferência:** app em modo simulado com plataforma iOS, no navegador, a 375 × 812: login, Painel, Histórico, Alertas e formulário. Análise sem problemas e 20 testes passando.
 - **Não mudado:** tema escuro (o app só tem o claro), menus, diálogos e barra de abas do Material, que funcionam no iPhone.
 
+### 29/11/2026 (madrugada) — Relatório sem datas e versão para iPhone no texto
+- **Pedido do autor:** relatar tudo no documento sem colocar datas, só numerando as figuras, e mostrar o app iOS.
+- **Datas retiradas** do Cap. 3, do Cap. 4, das legendas, dos Quadros 3, 9 e 11, das Tabelas 2 e 3 e do eixo do gráfico da operação ("1º dia", "2º dia"). Ficaram só onde são necessárias: cronograma (Quadro 7), "Acesso em" e datas de leis nas referências (ABNT) e o que aparece dentro das capturas de tela.
+- **Apêndice A** passou a se chamar "Etapas do desenvolvimento", com 16 etapas numeradas e sem datas (`relatorio_final/apendice_diario.py`). Este diário continua com datas, porque é o registro interno.
+- **Versão para iPhone no relatório (seção 3.4):** compilação no GitHub Actions (Figura 14, print do job com todas as etapas concluídas) e instalação com o xtool e Apple ID gratuito, com os limites de 7 dias e sem push; revisão das telas e o erro de largura em 375 pt; Figura 15 com login, Painel e registro da ação no modo iOS, capturados na pré-visualização do navegador com dados simulados, como o texto explica. Gráfico da operação virou a Figura 16.
+- Também atualizados: Quadro 1 (GitHub Actions e xtool), seção 2.5, Quadro 9 (linha "Plataformas do aplicativo"), Quadro 11, Cap. 4 (pendência da instalação no iPhone), sigla WSL e referências GITHUB e XTOOL. O relatório tem 47 páginas, e o único trecho em amarelo é o link do LinkedIn.
+- Evidências novas: `evidencias/2026-11-28_01` a `_04` (telas no modo iOS e job do GitHub Actions). Figuras montadas por `relatorio_final/figuras/montar_figs_ios.py`.
+- **Atenção:** a seção 1.7.9 diz que código, fotos e dados só são publicados com autorização da Mega Paper, e o repositório no GitHub está público. Confirmar com o gestor; sem autorização, tornar o repositório privado. Por isso o PDF novo ainda não foi enviado ao GitHub.
+
+### 29/11/2026 — Formatação no modelo da turma
+- **Referência:** entrega final de outro grupo da turma (CuidaLar), usada só como modelo de formatação. O conteúdo e a estrutura do relatório não foram copiados, a pedido do autor.
+- **Já estava igual:** capa e folha de rosto só com cidade e ano; Arial 12, espaçamento 1,5, texto justificado e recuo de primeira linha; legendas acima e fonte em 10 pt abaixo; referências em espaço simples, alinhadas à esquerda.
+- **Ajustado ao modelo:** títulos como na ABNT NBR 6024 (`1 PROJETO`, `1.1 TEMA` em maiúsculas sem negrito, `1.1.1 Objetivo geral` em negrito), "CONSIDERAÇÕES FINAIS" sem número e centralizado, sumário com a mesma tipografia dos títulos, "Fonte: elaborado pelo autor (2026)." nas 30 figuras, quadros e tabelas, e folha de rosto com "Relatório final do componente curricular Projeto Interdisciplinar de Extensão VI...". A função dos títulos fica em `relatorio_final/titulos.py`.
+- **Mantido de propósito:** "Acesso em" nas referências (obrigatório na ABNT NBR 6023 para fontes online, e o modelo também usa) e a ordem das listas (figuras, quadros, tabelas e siglas, como pede a ABNT NBR 14724; o modelo põe as siglas primeiro).
+- **Em aberto:** o modelo tem "Orientador: Prof. ..." na folha de rosto; o relatório lista os três professores. Confirmar com o autor.
+- **Confirmado pelo autor:** o orientador é o Prof. Leonardo Ropke (linha "Orientador" acrescentada na folha de rosto, antes dos professores). A Mega Paper autoriza todas as atividades do projeto, inclusive a divulgação de código, fotos e dados, e por isso foi escolhida como parceira. A seção 3.6 passou a registrar a autorização e o link do repositório público.
+
 ---
 
 ## Próximos passos
