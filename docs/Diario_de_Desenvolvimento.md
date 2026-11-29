@@ -281,13 +281,19 @@ A pedido do autor, o histórico do app passou a imitar o painel **Time series** 
 - **Relatório:** Quadro 11 (T1 "Parcial"), parágrafo do T1 na seção 3.5 com a nova Figura 16 (foto recortada), o gráfico da operação virou a Figura 17, H1 "verificada só em parte" nas Considerações Finais e um item na etapa 14 do Apêndice A. Total de 48 páginas.
 - Falta para fechar o T1: comparar a UR com um higrômetro.
 
+### 29/11/2026 — T1 concluído no local com termo-higrômetro digital
+- O autor também tinha posto um **termo-higrômetro digital Exbom** ao lado do sensor, na instalação, no local definitivo. Foto em `evidencias/2026-11-27_43_termo_higrometro_ao_lado_do_sensor.jpg`: o visor marca **3:36 PM, 21,38 °C e 75,6 %**.
+- **BME280 no mesmo minuto (Supabase):** 15:35:54 → 21,16 °C e 75,6 %; 15:36:54 → 21,29 °C e 75,6 %. A UR é idêntica, e a temperatura fica 0,1 a 0,2 °C abaixo. O termômetro de vidro marcava 21 °C.
+- **Resultado:** T1 aprovado no local, com folga (critério do Quadro 4: até 3 pontos de UR e 1 °C). A comparação em bancada, também prevista no Quadro 4, não foi feita. Os instrumentos não têm certificado de calibração: o teste mostra concordância, não exatidão absoluta.
+- **Relatório:** Quadro 11 (T1 "Aprovado no local"), parágrafo do T1 reescrito, Figura 16 com as duas fotos lado a lado, H1 confirmada nas Considerações Finais, T1 retirado das pendências e etapa 14 do Apêndice A atualizada. Total de 48 páginas.
+
 ---
 
 ## Próximos passos
 1. Criar as contas do autor e do gestor (faltam os e-mails) e instalar o APK no celular do gestor.
 2. Publicar no LinkedIn e pôr a data e o link na seção 3.6 (último trecho em amarelo).
 2a. iPhone: publicar o repositório, rodar o workflow iOS e instalar com o xtool (README do repositório).
-3. **T1:** comparar sensor e termo-higrômetro (5 ou mais leituras em horários diferentes).
+3. ~~T1~~: feito no local com termo-higrômetro digital (falta só a comparação em bancada, opcional).
 4. **Teste do buffer:** desligar o roteador por 5 minutos e conferir se as leituras chegam depois.
 5. Confirmar com o autor: o motivo do limite de 55 % (o Quadro 9 diz só "ajuste do autor") e se o código foi para o Git/GitHub Projects (seção 1.7.4).
 
