@@ -22,7 +22,7 @@ class MetricCard extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Row(children: [Icon(icon, size: 20), const SizedBox(width: 8), Text(label, style: text.titleSmall)]),
+              Row(children: [Icon(icon, size: 20), const SizedBox(width: 8), Flexible(child: Text(label, style: text.titleSmall))]),
               const SizedBox(height: 8),
               Text.rich(TextSpan(children: [
                 TextSpan(text: value, style: (large ? text.displayMedium : text.headlineMedium)?.copyWith(fontWeight: FontWeight.w600)),

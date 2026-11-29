@@ -86,4 +86,27 @@ void main() {
     expect(find.textContaining('Limite configurado: 55'), findsOneWidget);
     await auth.close();
   });
+
+  testWidgets('iPhone de 375 pt com texto grande: painel sem estouro de layout', variant: TargetPlatformVariant.only(TargetPlatform.iOS), (tester) async {
+    tester.view.physicalSize = const Size(375 * 3, 667 * 3);
+    tester.view.devicePixelRatio = 3;
+    tester.platformDispatcher.textScaleFactorTestValue = 1.3;
+    addTearDown(() {
+      tester.view.reset();
+      tester.platformDispatcher.clearTextScaleFactorTestValue();
+    });
+    final auth = AuthCubit(MockRepository())..restore();
+    final data = MockRepository(clock: () => DateTime.now());
+    await tester.pumpWidget(App(auth: auth, readings: data, history: data, alerts: data));
+    await tester.pumpAndSettle();
+
+    await tester.enterText(find.widgetWithText(TextFormField, 'E-mail'), 'op@megapaper.com');
+    await tester.enterText(find.widgetWithText(TextFormField, 'Senha'), 'megapaper');
+    await tester.tap(find.text('Entrar'));
+    await tester.pump(const Duration(milliseconds: 500));
+    await tester.pump();
+
+    expect(find.text('Ponto de orvalho'), findsOneWidget);
+    await auth.close();
+  });
 }

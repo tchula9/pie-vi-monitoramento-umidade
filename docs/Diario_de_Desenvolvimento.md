@@ -249,6 +249,13 @@ A pedido do autor, o histórico do app passou a imitar o painel **Time series** 
 - O README do repositório ganhou o passo a passo. Na cópia do diário que vai para o GitHub, o nome da rede Wi-Fi da empresa foi tirado.
 - Ainda não compilado: falta publicar o repositório no GitHub para o workflow rodar.
 
+### 28/11/2026 (noite) — Telas revisadas para o iPhone (skill ui-ux-pro-max)
+- Consultas à base da skill (Flutter e UX): widgets conforme a plataforma, suporte a texto grande (prioridade alta), indicador de carregamento no padrão da plataforma (alta), mostrar/ocultar senha, preenchimento automático e áreas seguras.
+- **Problema encontrado:** num iPhone de 375 pt (SE, mini) com o texto um pouco maior, o título dos cartões do Painel passava da largura do cartão ("Temperatura", "Ponto de orvalho"). Um teste novo (iOS, 375 × 667, texto 1,3×) reproduziu o estouro e passou depois da correção: o título agora quebra em duas linhas.
+- **Mudanças, mesmo código para Android e iPhone:** indicador de carregamento e "puxar para atualizar" adaptativos (no iPhone viram os do iOS); login com preenchimento automático em grupo (o iPhone oferece salvar e preencher a senha pelas Chaves do iCloud), e-mail sem correção automática e botão de mostrar/ocultar a senha; formulário de registro da ação com alça de arrastar, espaço para a barra inferior do iPhone e opções em lista com ✓ verde, como no iOS.
+- **Conferência:** app em modo simulado com plataforma iOS, no navegador, a 375 × 812: login, Painel, Histórico, Alertas e formulário. Análise sem problemas e 20 testes passando.
+- **Não mudado:** tema escuro (o app só tem o claro), menus, diálogos e barra de abas do Material, que funcionam no iPhone.
+
 ---
 
 ## Próximos passos

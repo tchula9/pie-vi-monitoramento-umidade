@@ -17,10 +17,10 @@ class AlertsScreen extends StatelessWidget {
       body: BlocConsumer<AlertsCubit, AlertsState>(
         listenWhen: (a, b) => b.message != null && a.message != b.message,
         listener: (context, s) => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(s.message!))),
-        builder: (context, s) => RefreshIndicator(
+        builder: (context, s) => RefreshIndicator.adaptive(
           onRefresh: () => context.read<AlertsCubit>().load(),
           child: s.loading && s.alerts.isEmpty
-              ? const Center(child: CircularProgressIndicator(semanticsLabel: 'Carregando alertas'))
+              ? const Center(child: CircularProgressIndicator.adaptive(semanticsLabel: 'Carregando alertas'))
               : s.alerts.isEmpty
                   ? ListView(children: const [
                       SizedBox(height: 120),
@@ -83,6 +83,8 @@ class _AlertCard extends StatelessWidget {
                 onPressed: () => showModalBottomSheet<void>(
                   context: context,
                   isScrollControlled: true,
+                  useSafeArea: true,
+                  showDragHandle: true,
                   builder: (_) => BlocProvider.value(value: context.read<AlertsCubit>(), child: _ActionSheet(alert: alert)),
                 ),
               ),
@@ -128,7 +130,7 @@ class _ActionSheetState extends State<_ActionSheet> {
   Widget build(BuildContext context) {
     final t = Theme.of(context).textTheme;
     return Padding(
-      padding: EdgeInsets.fromLTRB(20, 20, 20, 20 + MediaQuery.viewInsetsOf(context).bottom),
+      padding: EdgeInsets.fromLTRB(20, 0, 20, 20 + MediaQuery.viewInsetsOf(context).bottom + MediaQuery.paddingOf(context).bottom),
       child: SingleChildScrollView(
         child: Column(crossAxisAlignment: CrossAxisAlignment.start, mainAxisSize: MainAxisSize.min, children: [
           Text('Registrar ação', style: t.titleLarge),
@@ -138,7 +140,17 @@ class _ActionSheetState extends State<_ActionSheet> {
           RadioGroup<String>(
             groupValue: _action,
             onChanged: (v) => setState(() => _action = v),
-            child: Column(children: [for (final a in Alert.actions) RadioListTile<String>(value: a, title: Text(a), contentPadding: EdgeInsets.zero, dense: true)]),
+            child: Column(children: [
+              for (final a in Alert.actions)
+                RadioListTile<String>.adaptive(
+                  value: a,
+                  title: Text(a),
+                  contentPadding: EdgeInsets.zero,
+                  dense: true,
+                  useCupertinoCheckmarkStyle: true,
+                  activeColor: Theme.of(context).colorScheme.primary,
+                ),
+            ]),
           ),
           const SizedBox(height: 8),
           TextField(controller: _notes, maxLength: 500, maxLines: 2, decoration: const InputDecoration(labelText: 'Observações', border: OutlineInputBorder())),

@@ -69,7 +69,7 @@ class HistoryScreen extends StatelessWidget {
       body: BlocConsumer<HistoryCubit, HistoryState>(
         listenWhen: (a, b) => b.message != null && a.message != b.message,
         listener: (context, s) => ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(s.message!))),
-        builder: (context, s) => RefreshIndicator(
+        builder: (context, s) => RefreshIndicator.adaptive(
           onRefresh: () => context.read<HistoryCubit>().load(),
           child: ListView(
             padding: const EdgeInsets.all(16),
@@ -92,7 +92,7 @@ class HistoryScreen extends StatelessWidget {
               if (s.loading && s.readings.isEmpty)
                 const Padding(
                   padding: EdgeInsets.all(48),
-                  child: Center(child: CircularProgressIndicator(semanticsLabel: 'Carregando histórico')),
+                  child: Center(child: CircularProgressIndicator.adaptive(semanticsLabel: 'Carregando histórico')),
                 )
               else if (s.readings.isEmpty)
                 const Padding(

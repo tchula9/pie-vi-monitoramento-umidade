@@ -63,7 +63,7 @@ class App extends StatelessWidget {
         localizationsDelegates: GlobalMaterialLocalizations.delegates,
         home: BlocBuilder<AuthCubit, AuthState>(
           builder: (context, s) => switch (s) {
-            AuthChecking() => const Scaffold(body: Center(child: CircularProgressIndicator())),
+            AuthChecking() => const Scaffold(body: Center(child: CircularProgressIndicator.adaptive())),
             AuthLoggedOut() => const LoginScreen(),
             AuthLoggedIn() => HomeShell(readings: readings, history: history, alerts: alerts, push: push),
           },

@@ -29,10 +29,10 @@ class DashboardScreen extends StatelessWidget {
           final r = s.reading;
           if (r == null) {
             return s.loading
-                ? const Center(child: CircularProgressIndicator(semanticsLabel: 'Carregando leitura'))
+                ? const Center(child: CircularProgressIndicator.adaptive(semanticsLabel: 'Carregando leitura'))
                 : _Empty(onRetry: () => context.read<DashboardCubit>().refresh());
           }
-          return RefreshIndicator(
+          return RefreshIndicator.adaptive(
             onRefresh: () => context.read<DashboardCubit>().refresh(),
             child: ListView(
               padding: const EdgeInsets.all(16),
