@@ -273,6 +273,13 @@ A pedido do autor, o histórico do app passou a imitar o painel **Time series** 
 - **Em aberto:** o modelo tem "Orientador: Prof. ..." na folha de rosto; o relatório lista os três professores. Confirmar com o autor.
 - **Confirmado pelo autor:** o orientador é o Prof. Leonardo Ropke (linha "Orientador" acrescentada na folha de rosto, antes dos professores). A Mega Paper autoriza todas as atividades do projeto, inclusive a divulgação de código, fotos e dados, e por isso foi escolhida como parceira. A seção 3.6 passou a registrar a autorização e o link do repositório público.
 
+### 29/11/2026 — T1 parcial (temperatura) com o termômetro de vidro
+- O autor mandou a foto do termômetro de vidro ao lado do sensor, tirada na instalação, e informou que ele marcava **21 °C**. Foto em `evidencias/2026-11-27_42_termometro_ao_lado_do_sensor.jpg`.
+- **Horário estimado pelo banco:** a foto foi tirada no balcão da recepção, o mesmo cenário das fotos 17 e 41 (tapete verde). Ali, o ESP32 enviou das 15:33:54 às 15:39:54 (20,86 °C → 21,62 °C, ainda subindo). Às 15:42:26 vem um intervalo de 2 min 32 s, e os segundos das leituras mudam de :54 para :26, sinal de que o ESP32 foi religado ao ir para a bancada da produção, onde ficou em cerca de 21,9 °C.
+- **Resultado:** termômetro 21 °C e BME280 de 20,9 °C a 21,6 °C, diferença abaixo de 1 °C (tolerância do fabricante). É uma conferência aproximada (escala de 1 °C, lida a olho), e a UR não foi comparada.
+- **Relatório:** Quadro 11 (T1 "Parcial"), parágrafo do T1 na seção 3.5 com a nova Figura 16 (foto recortada), o gráfico da operação virou a Figura 17, H1 "verificada só em parte" nas Considerações Finais e um item na etapa 14 do Apêndice A. Total de 48 páginas.
+- Falta para fechar o T1: comparar a UR com um higrômetro.
+
 ---
 
 ## Próximos passos
