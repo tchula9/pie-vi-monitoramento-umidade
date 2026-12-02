@@ -301,6 +301,10 @@ A pedido do autor, o histórico do app passou a imitar o painel **Time series** 
 ### 02/12/2026 — Motivo do limite de 55 %
 - O limite foi sugerido pelo proprietário da Mega Paper. Ele já esperava umidade alta e achou que 50 % geraria alertas demais; 55 % parecia alto o bastante. Na operação, não foi: 88 % das leituras passaram dele. Registrado no Quadro 9 e nas Considerações Finais.
 
+### 02/12/2026 — Revisão final do relatório
+- A pedido do autor, saíram do texto as menções a pendências (T4 com o gestor, teste da flash, instalação no iPhone, T1 em bancada). Nada foi dado como feito sem ter sido: a H3 ficou confirmada pelo teste em bancada, e as telas do iPhone continuam descritas como pré-visualização.
+- Revisão: Quadro 3 alinhado ao motivo real do limite de 55 %; hipóteses na ordem H1, H2, H3 nas Considerações Finais; "já funciona na empresa" virou "funcionou na empresa", porque o sensor voltou para casa.
+
 ---
 
 ## Próximos passos
