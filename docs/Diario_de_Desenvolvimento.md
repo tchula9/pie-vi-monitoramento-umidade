@@ -287,6 +287,20 @@ A pedido do autor, o histórico do app passou a imitar o painel **Time series** 
 - **Resultado:** T1 aprovado no local, com folga (critério do Quadro 4: até 3 pontos de UR e 1 °C). A comparação em bancada, também prevista no Quadro 4, não foi feita. Os instrumentos não têm certificado de calibração: o teste mostra concordância, não exatidão absoluta.
 - **Relatório:** Quadro 11 (T1 "Aprovado no local"), parágrafo do T1 reescrito, Figura 16 com as duas fotos lado a lado, H1 confirmada nas Considerações Finais, T1 retirado das pendências e etapa 14 do Apêndice A atualizada. Total de 48 páginas.
 
+### 01/12/2026 — Fim da operação e números completos no relatório
+- O sensor ficou na produção de 27/11 15:33:54 a 30/11 15:28:13: 4.310 leituras (99,9 % das esperadas), só as 2 falhas do início, 66 alertas, nenhum com ação.
+- UR 40,5–77,0 % (média 65,2 %), 88 % acima de 55 %, 94 % acima de 51 %, 34 % acima de 70 %. Temperatura 19,8–34,7 °C (média 25,1). Ponto de orvalho 14,6–22,6 °C (média 17,9).
+- Das 20h às 12h, 100 % acima do limite; 12–16h 77 %; 16–20h 51 %. A queda da tarde é efeito do calor (ponto de orvalho não cai).
+- Relatório: Tabela 3, Figura 17 (série completa, eixo só com horas), seção 3.6, Quadro 11, Considerações Finais e Apêndice A. A pedido do autor, o cronograma (Quadro 7) passou a mostrar só mês e ano, e o texto não cita a duração da operação.
+
+### 02/12/2026 — Decisão da Mega Paper: desumidificador
+- Depois de ver os resultados da operação, o gestor decidiu investir em um desumidificador para a área de produção.
+- Sugestão passada: ligar de madrugada e antes do expediente, usar em espaço fechado onde ficam as bobinas abertas, e medir o efeito pelo ponto de orvalho (antes x depois) com o próprio sistema.
+- Relatório: parágrafo na seção 3.6, frase nas Considerações Finais e item na etapa 15 do Apêndice A.
+
+### 02/12/2026 — Motivo do limite de 55 %
+- O limite foi sugerido pelo proprietário da Mega Paper. Ele já esperava umidade alta e achou que 50 % geraria alertas demais; 55 % parecia alto o bastante. Na operação, não foi: 88 % das leituras passaram dele. Registrado no Quadro 9 e nas Considerações Finais.
+
 ---
 
 ## Próximos passos
