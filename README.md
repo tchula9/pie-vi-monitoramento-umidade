@@ -14,6 +14,16 @@ O aplicativo Flutter mostra painel, histórico e alertas.
 | `servidor/` | Esquema do banco (`supabase_esquema.sql`) e função `send-alert` |
 | `docs/` | Relatório final, documentação técnica, diário e guia de montagem |
 
+## Como testar o aplicativo (professor)
+Os APKs ficam na pasta [`apk/`](apk/) (abrir o arquivo e clicar em "Download raw file"). Funcionam em celulares Android 64 bits (ARM), que são praticamente todos os atuais.
+
+| Arquivo | Dados | Login |
+|---|---|---|
+| `Umidade_do_Armazem-demo.apk` | Simulados, sem internet | qualquer e-mail e a senha `megapaper` |
+| `Umidade_do_Armazem.apk` | Reais, do Supabase (operação na Mega Paper) | conta criada pelo autor; pedir ao Wesley |
+
+Roteiro: painel com UR, temperatura e ponto de orvalho; histórico com filtros, gráficos e exportação PDF/CSV; aba Alertas com registro da ação tomada.
+
 ## Configuração
 - Firmware: copiar `firmware/pievi_sensor/secrets.example.h` para `secrets.h` e preencher Wi-Fi, servidor e chave do dispositivo.
 - App: colocar o `google-services.json` do projeto Firebase em `app/android/app/`.
